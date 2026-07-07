@@ -9,3 +9,4 @@ print("\n")
 
 for x in val:
     print(x, end=",")
+
